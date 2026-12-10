@@ -7,7 +7,7 @@ variable "location" {
 variable "docker_image" {
   description = "Docker Hub image that the VM pulls and runs"
   type        = string
-  default     = "<ISSA_DOCKERHUB_USER>/cloudscale-app:latest" # CHANGE
+  default     = "benssa/cloudscale-app:latest"
 }
 
 variable "admin_username" {
