@@ -5,6 +5,7 @@ locals {
     Project     = "Project2"
     Environment = "production"
     StudentName = "Mohammed-Issa-Ramadan"
+    ManagedBy = "Terraform"
   }
 }
 
